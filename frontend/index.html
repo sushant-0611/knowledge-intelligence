@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Powered Multi-Organization Knowledge Intelligence Platform</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <img class="logo" id="logo" src="logo.svg" alt="" width="42" height="42">
+      <div>
+        <h1 id="brandTitle">AI-Powered Multi-Organization Knowledge Intelligence Platform</h1>
+        <p id="brandSub">Loading platform…</p>
+      </div>
+    </div>
+    <nav id="nav" class="nav"></nav>
+    <div class="sidefoot">
+      <span class="chip" id="storeMode">store: …</span>
+      <span class="chip" id="aiMode">ai: …</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h2 id="viewTitle">Dashboard</h2>
+        <p id="viewSub" class="muted"></p>
+      </div>
+      <div class="topactions">
+        <button class="btn" id="refreshBtn" type="button">Refresh</button>
+      </div>
+    </header>
+    <section id="content" class="content"></section>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <header class="modal-head">
+      <h3 id="modalTitle">Record</h3>
+      <button class="iconbtn" id="modalClose" type="button" aria-label="Close">&times;</button>
+    </header>
+    <form id="modalForm" class="form"></form>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
